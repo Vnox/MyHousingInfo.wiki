@@ -3,7 +3,7 @@
     This is a COGS121 project.
     **Member**: Shuangli Zhou
                 Situo Meng
-                Carlito Brigante
+                Deagan Monahan
                 Huaxiao Chen
                 Aurnik Islam
 
